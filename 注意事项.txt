@@ -1,0 +1,6 @@
+1.请用英文输入！！！
+2.如果下载失败，请翻墙
+3.下载时间可能会长一些，恳请耐心等待
+4.效果图见上面文件夹
+5.pip install tkinter threading torch os transformers diffusers matplotlib datetime sys multiprocessing
+6.CUDA加速会更快
